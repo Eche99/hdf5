@@ -1,0 +1,29 @@
+# CMake and build outputs
+/build/
+/build-*/
+/CMakeFiles/
+/Testing/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/DartConfiguration.tcl
+/Makefile
+/compile_commands.json
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.ilk
+*.d
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
